@@ -1,6 +1,6 @@
 require("dotenv").config();
 const express = require('express');
-const userRoutes = require('./src/routes/user.routes');
+const userRoutes = require('./src/Routers/user.router');
 
 const app = express();
 

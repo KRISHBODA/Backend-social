@@ -2,10 +2,9 @@ const express = require("express");
 
 const router = express.Router();
 
-//Test Route 
-router.get("/", (req,res) => {
-    res.send("all users");
-});
+const { getUsers } = require("../Controllers/user.controller");
+
+router.get("/", getUsers);
 
 
 module.exports = router;
